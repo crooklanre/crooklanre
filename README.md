@@ -109,16 +109,25 @@ Showcase of projects, experience and blogs.
 ## Connect With Me
 
 Portfolio:
-https://crooklanre.github.io
+[click here](https://crooklanre.github.io)
 
 LinkedIn:
-(Add LinkedIn)
+[click here](Add LinkedIn)
 
 Email:
-(Email)[crooklanre@gmail.com]
+[click here](mailto:crooklanre@gmail.com)
 
 Twitter/X:
-(Add X)
+[click here](https://x.com/crooklanre)
 
 Fiverr :
-(fiverr profile)[https://www.fiverr.com/crook_lanre?public_mode=true]
+[click here](https://www.fiverr.com/crook_lanre?public_mode=true)
+
+Facebook: 
+[click here](https://www.facebook.com/share/167NiLS7qY4/)
+
+Instagram: 
+[click here](https://www.instagram.com/crooklanre?igsh=MnR0eDgxZXd1bjhv)
+
+Snapchat:
+[click here](https://www.snapchat.com/add/crooklanre?share_id=FTaIWqz6PU4&locale=en-US)
