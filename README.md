@@ -16,7 +16,6 @@ I enjoy solving complex engineering problems using Rust, Go, C/C++, Python, Java
 - 🌐 React | TypeScript | JavaScript
 - 🗄 PostgreSQL | MySQL | SQLite
 - ☁ Docker | Linux | Git | CI/CD
-- 🇳🇬 Based in Nigeria
 - 🌍 Open to Remote Opportunities
 
 ---
