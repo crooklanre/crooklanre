@@ -111,13 +111,17 @@ Portfolio:
 [click here](https://crooklanre.github.io)
 
 LinkedIn:
-[click here](Add LinkedIn)
+[click here](https://ng.linkedin.com/in/lanre-crook-0815a9436)
 
 Email:
 [click here](mailto:crooklanre@gmail.com)
 
 Twitter/X:
 [click here](https://x.com/crooklanre)
+
+Upwork: 
+[click here](https://www.upwork.com/freelancers/~01dbc96b42f140620f
+)
 
 Fiverr :
 [click here](https://www.fiverr.com/crook_lanre?public_mode=true)
